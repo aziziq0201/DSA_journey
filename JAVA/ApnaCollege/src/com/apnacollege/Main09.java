@@ -1,6 +1,6 @@
 package com.apnacollege;
 
-public class Main9 {
+public class Main09 {
     
     public static void PrintJava() {
         System.out.println("Hello Java");

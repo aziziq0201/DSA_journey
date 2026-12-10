@@ -1,6 +1,6 @@
 package com.apnacollege;
 
-public class Main4 {
+public class Main04 {
     public static void main (String[] args) {
         
         //Casting

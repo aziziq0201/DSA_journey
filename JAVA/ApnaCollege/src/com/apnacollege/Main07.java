@@ -1,7 +1,7 @@
 package com.apnacollege;
 
 import java.util.Scanner;
-public class Main7 {
+public class Main07 {
     public static void main(String[] args) {
         //LOOPS (for,do-while, while)
         // print 1-100

@@ -2,7 +2,7 @@ package com.apnacollege;
 
 import java.util.Scanner;
 
-public class Main6 {
+public class Main06 {
     public static void main(String[] args) {
         // Comparison Operators;
 
