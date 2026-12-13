@@ -5,7 +5,7 @@ class Student {
     static String school;
 
     public static void changeSchool() {
-        school = "newschool"
+        school = "newschool";
     }
 }
 public class oops09 {
