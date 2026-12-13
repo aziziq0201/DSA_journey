@@ -30,7 +30,7 @@ class EquilateralTriangle extends Triangle {
 }
 public class oops06 {
     public static void main(String args[]) {
-        Triangle t1 = new Triangle();
+        Triangle t1 = new Triangle();   
         t1.color = "red";
 
         Bank.Account account1 = new Bank.Account();
