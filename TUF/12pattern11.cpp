@@ -9,8 +9,7 @@ void pattern8(int n) {
         else num = 0;
         for(int j = 0; j <= i; j++) {
             cout << num;
-            if(num == 1) num = 0;
-            else num = 1;
+            num = 1 - num;
         }
         cout << endl;
     }
